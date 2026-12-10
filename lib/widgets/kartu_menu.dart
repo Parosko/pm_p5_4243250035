@@ -1,3 +1,4 @@
+import 'package:kuliner_medan/widgets/tombol_favorit.dart';
 import 'package:material_ui/material_ui.dart';
 
 // komponen kartu menu (Stateless)
@@ -52,7 +53,7 @@ class KartuMenu extends StatelessWidget {
                 ],
               ),
             ),
-            ?trailing,
+            trailing ?? TombolFavorit(namaMenu: nama),
           ],
         ),
       ),

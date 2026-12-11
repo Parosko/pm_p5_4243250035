@@ -4,10 +4,10 @@ Aplikasi satu halaman untuk **Warung Bakso Mas Budi** (Jl. STM No. 18, Medan) me
 
 ## Identitas
 
-- **Nama:** `<Isi Nama Anda>`
-- **NIM:** `<Isi NIM Anda>`
-- **Kelas:** `<Isi Kelas Anda>`
-- **Mata Kuliah:** Pemrograman Mobile (`3KOM40215`)
+- **Nama:** `Farizky Aulia Lubis`
+- **NIM:** `4243250035`
+- **Kelas:** `PSIK 24C`
+- **Mata Kuliah:** Pemrograman Mobile 
 
 ---
 
@@ -58,4 +58,4 @@ flutter test
 
 ## Pernyataan Penggunaan AI
 
-Dalam pengerjaan tugas ini, saya menggunakan bantuan AI untuk menyusun struktur awal proyek serta memvalidasi implementasi widget Material.Seluruh kode, konsep UMKM, tangkapan layar, dan hasil pengujian telah saya periksa dan jalankan secara langsung.
+Dalam pengerjaan tugas ini, saya menggunakan bantuan AI untuk menyusun struktur awal proyek, membantu penyusunan README serta memvalidasi implementasi widget Material.Seluruh kode, konsep UMKM, tangkapan layar, dan hasil pengujian telah saya periksa dan jalankan secara langsung.
